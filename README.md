@@ -30,7 +30,3 @@
     ```bash
     python app.py
     ```
-
-## Credentials
-- **Admin**: `admin` / `admin123`
-- **User**: `user` / `user123`
